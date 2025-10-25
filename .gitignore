@@ -9,3 +9,9 @@
 /src/S3Migrator/obj
 /src/S3Migrator/bin
 /.vs
+/src/AWSS3Operations/appsettings.Development.json
+/src/AWSS3Operations/appsettings.json
+/src/FileUpload/appsettings.Development.json
+/src/FileUpload/appsettings.json
+/src/S3Migrator/appsettings.json
+/src/S3Migrator/appsettings.Development.json
