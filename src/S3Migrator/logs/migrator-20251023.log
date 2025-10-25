@@ -1,0 +1,1066 @@
+2025-10-23 03:15:00.267 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 03:15:02.123 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 03:15:06.372 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 03:15:06.397 +05:30 [INF] Now listening on: http://0.0.0.0:51281
+2025-10-23 03:15:06.442 +05:30 [ERR] Failed executing DbCommand (192ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 03:15:06.485 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 03:15:06.485 +05:30 [INF] Hosting environment: Development
+2025-10-23 03:15:06.485 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 03:15:06.494 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'S3Migrator.Data.MigrationDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'FileRecord'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:af69fd71-03bc-4a42-bf42-950ad7b79a85
+Error Number:208,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'FileRecord'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.<>c__DisplayClass30_0`2.<<ExecuteAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:af69fd71-03bc-4a42-bf42-950ad7b79a85
+Error Number:208,State:1,Class:16
+2025-10-23 03:28:05.230 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:28:05.269 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-23 03:28:05.304 +05:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2025-10-23 03:28:05.381 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2025-10-23 03:28:05.390 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:28:05.390 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-23 03:28:05.398 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-10-23 03:28:05.407 +05:30 [INF] Applying migration '20251022215651_AddedFileRecordTable'.
+2025-10-23 03:28:05.423 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [FileRecord] (
+    [Id] bigint NOT NULL IDENTITY,
+    [LibraryCode] nvarchar(128) NOT NULL,
+    [FileStorage] int NOT NULL,
+    [RelativePath] nvarchar(1024) NOT NULL,
+    [FileName] nvarchar(256) NULL,
+    [ContentType] nvarchar(256) NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [ModifiedAt] datetime2 NULL,
+    CONSTRAINT [PK_FileRecord] PRIMARY KEY ([Id])
+);
+2025-10-23 03:28:05.429 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_FileRecord_FileStorage_LibraryCode_Id_CreatedAt] ON [FileRecord] ([FileStorage], [LibraryCode], [Id], [CreatedAt]);
+2025-10-23 03:28:05.438 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20251022215651_AddedFileRecordTable', N'9.0.10');
+2025-10-23 03:28:05.445 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2025-10-23 03:50:07.683 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:50:07.731 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-23 03:50:07.759 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2025-10-23 03:50:07.849 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2025-10-23 03:50:07.858 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:50:07.859 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-23 03:50:07.863 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-10-23 03:50:07.873 +05:30 [INF] Applying migration '20251022215651_AddedFileRecordTable'.
+2025-10-23 03:50:07.889 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [FileRecord] (
+    [Id] bigint NOT NULL IDENTITY,
+    [LibraryCode] nvarchar(128) NOT NULL,
+    [FileStorage] int NOT NULL,
+    [RelativePath] nvarchar(1024) NOT NULL,
+    [FileName] nvarchar(256) NULL,
+    [ContentType] nvarchar(256) NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [ModifiedAt] datetime2 NULL,
+    CONSTRAINT [PK_FileRecord] PRIMARY KEY ([Id])
+);
+2025-10-23 03:50:07.894 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_FileRecord_FileStorage_LibraryCode_Id_CreatedAt] ON [FileRecord] ([FileStorage], [LibraryCode], [Id], [CreatedAt]);
+2025-10-23 03:50:07.899 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20251022215651_AddedFileRecordTable', N'9.0.10');
+2025-10-23 03:50:07.907 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2025-10-23 03:52:55.105 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:52:55.177 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-23 03:52:55.208 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2025-10-23 03:52:55.338 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2025-10-23 03:52:55.349 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:52:55.350 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-23 03:52:55.357 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-10-23 03:52:55.364 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-23 03:52:55.370 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2025-10-23 03:55:37.680 +05:30 [INF] Executed DbCommand (237ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+CREATE DATABASE [AWSS3Operations];
+2025-10-23 03:55:37.840 +05:30 [INF] Executed DbCommand (123ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [AWSS3Operations] SET READ_COMMITTED_SNAPSHOT ON;
+END;
+2025-10-23 03:55:37.853 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:55:37.857 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-23 03:55:37.876 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2025-10-23 03:55:37.934 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2025-10-23 03:55:37.942 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-23 03:55:37.943 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-23 03:55:37.961 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-10-23 03:55:37.971 +05:30 [INF] Applying migration '20251022215651_AddedFileRecordTable'.
+2025-10-23 03:55:37.985 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [FileRecord] (
+    [Id] bigint NOT NULL IDENTITY,
+    [LibraryCode] nvarchar(128) NOT NULL,
+    [FileStorage] int NOT NULL,
+    [RelativePath] nvarchar(1024) NOT NULL,
+    [FileName] nvarchar(256) NULL,
+    [ContentType] nvarchar(256) NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [ModifiedAt] datetime2 NULL,
+    CONSTRAINT [PK_FileRecord] PRIMARY KEY ([Id])
+);
+2025-10-23 03:55:37.986 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_FileRecord_FileStorage_LibraryCode_Id_CreatedAt] ON [FileRecord] ([FileStorage], [LibraryCode], [Id], [CreatedAt]);
+2025-10-23 03:55:37.992 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20251022215651_AddedFileRecordTable', N'9.0.10');
+2025-10-23 03:55:37.998 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2025-10-23 20:46:17.897 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 20:46:19.419 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 20:46:25.908 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 20:46:25.967 +05:30 [INF] Now listening on: http://0.0.0.0:51160
+2025-10-23 20:46:26.022 +05:30 [INF] Executed DbCommand (318ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 20:46:26.110 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 20:46:26.111 +05:30 [INF] Hosting environment: Development
+2025-10-23 20:46:26.111 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 20:51:09.779 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 20:51:14.721 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 20:51:29.338 +05:30 [INF] Executed DbCommand (167ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 20:51:29.381 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 20:51:29.406 +05:30 [INF] Now listening on: http://0.0.0.0:62203
+2025-10-23 20:51:29.539 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 20:51:29.539 +05:30 [INF] Hosting environment: Development
+2025-10-23 20:51:29.540 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 20:55:27.054 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 20:55:29.195 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 20:55:34.217 +05:30 [INF] Executed DbCommand (151ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 20:55:34.329 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 20:55:34.371 +05:30 [INF] Now listening on: http://0.0.0.0:51091
+2025-10-23 20:55:34.546 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 20:55:34.546 +05:30 [INF] Hosting environment: Development
+2025-10-23 20:55:34.547 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 20:55:44.090 +05:30 [ERR] BackgroundService failed
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 20:55:44.131 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 20:55:44.140 +05:30 [INF] Application is shutting down...
+2025-10-23 20:57:09.653 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 20:57:10.922 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 20:57:14.858 +05:30 [INF] Executed DbCommand (171ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 20:57:14.942 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 20:57:14.968 +05:30 [INF] Now listening on: http://0.0.0.0:50075
+2025-10-23 20:57:15.119 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 20:57:15.119 +05:30 [INF] Hosting environment: Development
+2025-10-23 20:57:15.120 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 20:57:30.304 +05:30 [ERR] BackgroundService failed
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 20:57:30.312 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 20:57:30.318 +05:30 [INF] Application is shutting down...
+2025-10-23 21:06:22.940 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 21:06:24.362 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 21:06:27.777 +05:30 [INF] Executed DbCommand (170ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 21:06:27.875 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 21:06:27.910 +05:30 [INF] Now listening on: http://0.0.0.0:56213
+2025-10-23 21:06:28.096 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 21:06:28.096 +05:30 [INF] Hosting environment: Development
+2025-10-23 21:06:28.096 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 21:06:46.629 +05:30 [ERR] BackgroundService failed
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 21:06:46.635 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 21:06:46.640 +05:30 [INF] Application is shutting down...
+2025-10-23 21:20:12.301 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 21:20:12.837 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 21:20:15.290 +05:30 [INF] Executed DbCommand (70ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 21:20:15.334 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 21:20:15.343 +05:30 [INF] Now listening on: http://0.0.0.0:64767
+2025-10-23 21:20:15.403 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 21:20:15.403 +05:30 [INF] Hosting environment: Development
+2025-10-23 21:20:15.403 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 21:20:20.081 +05:30 [ERR] BackgroundService failed
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 21:20:20.098 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 21:20:20.103 +05:30 [INF] Application is shutting down...
+2025-10-23 21:21:50.414 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 21:21:51.141 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 21:21:53.361 +05:30 [INF] Executed DbCommand (67ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 21:21:53.406 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 21:21:53.419 +05:30 [INF] Now listening on: http://0.0.0.0:57301
+2025-10-23 21:21:53.531 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 21:21:53.531 +05:30 [INF] Hosting environment: Development
+2025-10-23 21:21:53.531 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 21:21:59.857 +05:30 [ERR] BackgroundService failed
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 21:21:59.864 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+Amazon.Runtime.AmazonClientException: Failed to resolve AWS credentials. The credential providers used to search for credentials returned the following errors:
+
+Exception 1 of 4: The environment variables AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY/AWS_SESSION_TOKEN were not set with AWS credentials.
+Exception 2 of 4: The webIdentityTokenFile must be an absolute path. (Parameter 'webIdentityTokenFile')
+Exception 3 of 4: Unable to find the "default" profile.
+Exception 4 of 4: Failed to connect to EC2 instance metadata to retrieve credentials: Unable to get IAM security credentials from EC2 Instance Metadata Service..
+
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.InternalGetCredentials()
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.ResolveIdentity(IClientConfig clientConfig)
+   at Amazon.Runtime.Credentials.DefaultAWSCredentialsIdentityResolver.Amazon.Runtime.Identity.IIdentityResolver.ResolveIdentityAsync(IClientConfig clientConfig, CancellationToken cancellationToken)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.PreInvokeAsync(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.BaseAuthResolverHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 21:21:59.870 +05:30 [INF] Application is shutting down...
+2025-10-23 21:29:33.112 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 21:29:33.743 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 21:29:35.335 +05:30 [INF] Executed DbCommand (66ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 21:29:35.381 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 21:29:35.395 +05:30 [INF] Now listening on: http://0.0.0.0:49821
+2025-10-23 21:29:35.486 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 21:29:35.486 +05:30 [INF] Hosting environment: Development
+2025-10-23 21:29:35.487 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 22:25:31.104 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 22:25:31.984 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 22:25:34.289 +05:30 [INF] Executed DbCommand (72ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 22:25:34.309 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 22:25:34.320 +05:30 [INF] Now listening on: http://0.0.0.0:52911
+2025-10-23 22:25:34.401 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 22:25:34.401 +05:30 [INF] Hosting environment: Development
+2025-10-23 22:25:34.401 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 22:38:47.005 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 22:38:47.667 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 22:38:52.085 +05:30 [INF] Executed DbCommand (230ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 22:38:52.155 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 22:38:52.186 +05:30 [INF] Now listening on: http://0.0.0.0:56903
+2025-10-23 22:38:52.405 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 22:38:52.407 +05:30 [INF] Hosting environment: Development
+2025-10-23 22:38:52.407 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 22:40:49.223 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 22:40:57.069 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 22:41:07.810 +05:30 [INF] Executed DbCommand (181ms) [Parameters=[@__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+2025-10-23 22:41:12.441 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 22:43:46.088 +05:30 [ERR] BackgroundService failed
+System.ArgumentException: Key is a required property and must be set before making this call. (Parameter 'GetObjectMetadataRequest.Key')
+   at Amazon.S3.Model.Internal.MarshallTransformations.GetObjectMetadataRequestMarshaller.Marshall(GetObjectMetadataRequest publicRequest)
+   at Amazon.S3.Model.Internal.MarshallTransformations.GetObjectMetadataRequestMarshaller.Marshall(AmazonWebServiceRequest input)
+   at Amazon.Runtime.Internal.Marshaller.PreInvoke(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.Marshaller.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.PipelineHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3PreMarshallHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.PipelineHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.<>n__0[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 22:43:46.115 +05:30 [FTL] The HostOptions.BackgroundServiceExceptionBehavior is configured to StopHost. A BackgroundService has thrown an unhandled exception, and the IHost instance is stopping. To avoid this behavior, configure this to Ignore; however the BackgroundService will not be restarted.
+System.ArgumentException: Key is a required property and must be set before making this call. (Parameter 'GetObjectMetadataRequest.Key')
+   at Amazon.S3.Model.Internal.MarshallTransformations.GetObjectMetadataRequestMarshaller.Marshall(GetObjectMetadataRequest publicRequest)
+   at Amazon.S3.Model.Internal.MarshallTransformations.GetObjectMetadataRequestMarshaller.Marshall(AmazonWebServiceRequest input)
+   at Amazon.Runtime.Internal.Marshaller.PreInvoke(IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.Marshaller.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.PipelineHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3PreMarshallHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.PipelineHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.<>n__0[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.CallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.S3.Internal.AmazonS3ExceptionHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.ErrorCallbackHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at Amazon.Runtime.Internal.MetricsHandler.InvokeAsync[T](IExecutionContext executionContext)
+   at S3Migrator.Services.S3Uploader.ExistsAsync(String key, CancellationToken ct) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\S3Uploader.cs:line 87
+   at S3Migrator.Services.MigrationWorker.<>c__DisplayClass7_1.<<ExecuteAsync>b__2>d.MoveNext() in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 85
+--- End of stack trace from previous location ---
+   at System.Threading.Tasks.Parallel.<>c__53`1.<<ForEachAsync>b__53_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at S3Migrator.Services.MigrationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\Services\MigrationWorker.cs:line 69
+   at Microsoft.Extensions.Hosting.Internal.Host.TryExecuteBackgroundServiceAsync(BackgroundService backgroundService)
+2025-10-23 22:43:46.120 +05:30 [INF] Application is shutting down...
+2025-10-23 22:43:46.202 +05:30 [ERR] Hosting failed to start
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-23 22:44:45.044 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 22:44:47.827 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 22:44:49.278 +05:30 [INF] Executed DbCommand (46ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 22:44:49.339 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 22:44:49.353 +05:30 [INF] Now listening on: http://0.0.0.0:50278
+2025-10-23 22:44:55.797 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 22:44:55.797 +05:30 [INF] Hosting environment: Development
+2025-10-23 22:44:55.797 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 22:44:55.802 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/ - null null
+2025-10-23 22:44:55.857 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-23 22:44:55.928 +05:30 [INF] Executing endpoint '/Index'
+2025-10-23 22:44:55.964 +05:30 [INF] Route matched with {page = "/Index"}. Executing page /Index
+2025-10-23 22:44:55.976 +05:30 [INF] Executing handler method S3Migrator.Pages.IndexModel.OnGet - ModelState is "Valid"
+2025-10-23 22:44:55.977 +05:30 [INF] Executed handler method OnGet, returned result .
+2025-10-23 22:44:55.980 +05:30 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-10-23 22:44:55.981 +05:30 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-10-23 22:44:56.028 +05:30 [INF] Executed page /Index in 59.7173ms
+2025-10-23 22:44:56.031 +05:30 [INF] Executed endpoint '/Index'
+2025-10-23 22:44:56.034 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/ - 200 null text/html; charset=utf-8 246.3232ms
+2025-10-23 22:46:39.189 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 22:46:42.455 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 22:46:45.814 +05:30 [INF] Executed DbCommand (146ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 22:46:45.893 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 22:46:45.942 +05:30 [INF] Now listening on: http://0.0.0.0:53440
+2025-10-23 22:46:50.439 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 22:46:50.439 +05:30 [INF] Hosting environment: Development
+2025-10-23 22:46:50.439 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator
+2025-10-23 22:47:04.300 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/ - null null
+2025-10-23 22:47:04.345 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-23 22:47:04.420 +05:30 [INF] Executing endpoint '/Index'
+2025-10-23 22:47:04.451 +05:30 [INF] Route matched with {page = "/Index"}. Executing page /Index
+2025-10-23 22:47:04.465 +05:30 [INF] Executing handler method S3Migrator.Pages.IndexModel.OnGet - ModelState is "Valid"
+2025-10-23 22:47:04.466 +05:30 [INF] Executed handler method OnGet, returned result .
+2025-10-23 22:47:04.470 +05:30 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-10-23 22:47:04.470 +05:30 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-10-23 22:47:04.528 +05:30 [INF] Executed page /Index in 72.1217ms
+2025-10-23 22:47:04.533 +05:30 [INF] Executed endpoint '/Index'
+2025-10-23 22:47:04.540 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/ - 200 null text/html; charset=utf-8 253.4238ms
+2025-10-23 22:47:04.569 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/js/dashboard.js - null null
+2025-10-23 22:47:04.579 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-23 22:47:04.579 +05:30 [INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint'
+2025-10-23 22:47:04.586 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 6.8059ms
+2025-10-23 22:47:04.730 +05:30 [INF] Sending file. Request path: 'js/dashboard.js'. Physical path: 'D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\obj\Debug\net9.0\compressed\y34z8l8a2y-xr95mbuejt.gz'
+2025-10-23 22:47:04.731 +05:30 [INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint'
+2025-10-23 22:47:04.731 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/js/dashboard.js - 200 1296 text/javascript 163.5666ms
+2025-10-23 22:47:04.844 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/_vs/browserLink - null null
+2025-10-23 22:47:04.902 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.184ms
+2025-10-23 22:47:04.967 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:04.978 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:05.017 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:05.033 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:05.034 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 66.44ms
+2025-10-23 22:47:09.233 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/favicon.ico - null null
+2025-10-23 22:47:09.236 +05:30 [INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint'
+2025-10-23 22:47:09.247 +05:30 [INF] Sending file. Request path: 'favicon.ico'. Physical path: 'D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\obj\Debug\net9.0\compressed\fa1lf8yexu-61n19gt1b8.gz'
+2025-10-23 22:47:09.247 +05:30 [INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint'
+2025-10-23 22:47:09.248 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/favicon.ico - 200 5463 image/x-icon 14.9111ms
+2025-10-23 22:47:10.115 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:10.115 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:10.115 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:10.117 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:10.118 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.0331ms
+2025-10-23 22:47:11.140 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:11.142 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:11.150 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:11.170 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:11.170 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 30.4255ms
+2025-10-23 22:47:12.305 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:12.307 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:12.320 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:12.350 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:12.351 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 45.8441ms
+2025-10-23 22:47:13.386 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:13.387 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:13.387 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:13.392 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:13.393 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 7.5036ms
+2025-10-23 22:47:14.412 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:14.415 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:14.416 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:14.420 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:14.421 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 8.7613ms
+2025-10-23 22:47:15.435 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:15.436 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:15.436 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:15.439 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:15.440 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.875ms
+2025-10-23 22:47:16.461 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:16.462 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:16.462 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:16.469 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:16.469 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 8.4441ms
+2025-10-23 22:47:17.484 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:17.485 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:17.485 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:17.487 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:17.487 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.7899ms
+2025-10-23 22:47:18.518 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:18.520 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:18.522 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:18.526 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:18.526 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 8.8311ms
+2025-10-23 22:47:19.554 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:19.554 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:19.555 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:19.559 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:19.559 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 5.5875ms
+2025-10-23 22:47:20.570 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:20.574 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:20.574 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:20.579 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:20.580 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 9.6192ms
+2025-10-23 22:47:21.611 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:21.611 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:21.611 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:21.613 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:21.613 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.0122ms
+2025-10-23 22:47:23.450 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:23.912 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:23.913 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:24.448 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:24.448 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 998.1165ms
+2025-10-23 22:47:26.125 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:26.125 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:26.125 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:26.129 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:26.129 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.6487ms
+2025-10-23 22:47:28.129 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:28.129 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:28.129 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:28.131 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:28.131 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.6514ms
+2025-10-23 22:47:30.509 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:30.528 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:30.528 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:31.494 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:31.758 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1250.9336ms
+2025-10-23 22:47:32.770 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:32.770 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:32.771 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:32.774 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:32.774 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.5628ms
+2025-10-23 22:47:34.052 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:34.257 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:34.258 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:34.263 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:34.263 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 211.7592ms
+2025-10-23 22:47:35.364 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:35.841 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:35.841 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:35.844 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:35.845 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 480.6815ms
+2025-10-23 22:47:36.858 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:36.859 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:36.859 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:36.862 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:36.863 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.419ms
+2025-10-23 22:47:37.876 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:37.878 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:37.878 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:37.885 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:37.885 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 8.4549ms
+2025-10-23 22:47:38.908 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:38.908 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:38.909 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:38.912 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:38.912 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.1584ms
+2025-10-23 22:47:39.924 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:39.924 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:39.924 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:39.926 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:39.926 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.194ms
+2025-10-23 22:47:40.939 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:40.939 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:40.940 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:40.942 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:40.942 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.2865ms
+2025-10-23 22:47:41.961 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:41.962 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:41.962 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:41.964 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:41.965 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.8588ms
+2025-10-23 22:47:42.978 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:42.978 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:42.979 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:42.982 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:42.982 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.408ms
+2025-10-23 22:47:44.002 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:44.002 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:44.003 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:44.005 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:44.005 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.9868ms
+2025-10-23 22:47:45.022 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:45.023 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:45.023 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:45.025 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:45.025 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.9683ms
+2025-10-23 22:47:46.072 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:46.074 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:46.074 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:46.087 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:46.087 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 14.4879ms
+2025-10-23 22:47:48.128 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:48.687 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:48.927 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:48.941 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:48.941 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1105.187ms
+2025-10-23 22:47:49.951 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:49.952 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:49.953 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:49.956 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:49.958 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.743ms
+2025-10-23 22:47:50.981 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:50.982 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:50.982 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:50.988 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:50.988 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 7.4398ms
+2025-10-23 22:47:52.005 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:52.005 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:52.006 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:52.011 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:52.011 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 6.4244ms
+2025-10-23 22:47:53.040 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:53.041 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:53.041 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:53.067 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:53.067 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 26.8742ms
+2025-10-23 22:47:54.096 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:54.097 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:54.097 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:54.102 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:54.102 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 5.5094ms
+2025-10-23 22:47:55.138 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:55.139 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:55.139 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:55.143 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:55.143 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.3868ms
+2025-10-23 22:47:57.127 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:57.127 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:57.127 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:57.129 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:57.129 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.12ms
+2025-10-23 22:47:59.125 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:47:59.126 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:59.126 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:47:59.129 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:47:59.130 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.2834ms
+2025-10-23 22:48:01.131 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:01.131 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:01.132 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:01.133 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:01.133 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.2266ms
+2025-10-23 22:48:03.133 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:03.133 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:03.133 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:03.134 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:03.134 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1.5722ms
+2025-10-23 22:48:05.135 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:05.135 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:05.135 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:05.136 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:05.136 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1.2838ms
+2025-10-23 22:48:07.134 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:07.134 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:07.135 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:07.136 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:07.136 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1.9152ms
+2025-10-23 22:48:09.136 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:09.136 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:09.136 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:09.137 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:09.138 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1.4292ms
+2025-10-23 22:48:11.130 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:11.130 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:11.130 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:11.131 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:11.132 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1.6268ms
+2025-10-23 22:48:13.138 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:13.138 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:13.139 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:13.140 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:13.141 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.4599ms
+2025-10-23 22:48:15.125 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:15.125 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:15.125 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:15.127 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:15.127 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.809ms
+2025-10-23 22:48:17.553 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:17.554 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:17.554 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:17.556 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:17.556 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.0355ms
+2025-10-23 22:48:19.130 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:19.131 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:19.131 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:19.132 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:19.132 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.1933ms
+2025-10-23 22:48:21.060 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:21.061 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:21.061 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:21.064 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:21.064 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.9732ms
+2025-10-23 22:48:22.087 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:22.087 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:22.087 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:22.089 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:22.089 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.0189ms
+2025-10-23 22:48:23.112 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:23.113 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:23.113 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:23.115 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:23.115 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.5858ms
+2025-10-23 22:48:24.137 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:24.137 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:24.138 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:24.139 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:24.139 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.3242ms
+2025-10-23 22:48:25.154 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:25.155 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:25.155 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:25.158 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:25.159 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.155ms
+2025-10-23 22:48:28.426 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/ - null null
+2025-10-23 22:48:28.440 +05:30 [INF] Executing endpoint '/Index'
+2025-10-23 22:48:28.441 +05:30 [INF] Route matched with {page = "/Index"}. Executing page /Index
+2025-10-23 22:48:28.443 +05:30 [INF] Executing handler method S3Migrator.Pages.IndexModel.OnGet - ModelState is "Valid"
+2025-10-23 22:48:28.443 +05:30 [INF] Executed handler method OnGet, returned result .
+2025-10-23 22:48:28.443 +05:30 [INF] Executing an implicit handler method - ModelState is "Valid"
+2025-10-23 22:48:28.443 +05:30 [INF] Executed an implicit handler method, returned result Microsoft.AspNetCore.Mvc.RazorPages.PageResult.
+2025-10-23 22:48:29.292 +05:30 [INF] Executed page /Index in 849.9829ms
+2025-10-23 22:48:29.292 +05:30 [INF] Executed endpoint '/Index'
+2025-10-23 22:48:29.292 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/ - 200 null text/html; charset=utf-8 866.8678ms
+2025-10-23 22:48:29.332 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/js/dashboard.js - null null
+2025-10-23 22:48:29.336 +05:30 [INF] Executing endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint'
+2025-10-23 22:48:29.338 +05:30 [INF] Sending file. Request path: 'js/dashboard.js'. Physical path: 'D:\AWS operations\C#\AWSS3Operation\src\S3Migrator\obj\Debug\net9.0\compressed\y34z8l8a2y-xr95mbuejt.gz'
+2025-10-23 22:48:29.339 +05:30 [INF] Executed endpoint 'Microsoft.AspNetCore.Routing.RouteEndpoint'
+2025-10-23 22:48:29.339 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/js/dashboard.js - 200 1296 text/javascript 6.7575ms
+2025-10-23 22:48:29.348 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-23 22:48:29.348 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.2958ms
+2025-10-23 22:48:29.464 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/_vs/browserLink - null null
+2025-10-23 22:48:29.494 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.5081ms
+2025-10-23 22:48:29.531 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:29.531 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:29.531 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:29.534 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:29.534 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.0051ms
+2025-10-23 22:48:32.032 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:32.032 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:32.032 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:32.036 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:32.036 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.4245ms
+2025-10-23 22:48:33.122 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:33.122 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:33.122 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:33.125 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:33.125 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.2265ms
+2025-10-23 22:48:34.139 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:34.139 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:34.139 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:34.140 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:34.141 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 1.7785ms
+2025-10-23 22:48:35.156 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:35.157 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:35.157 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:35.160 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:35.160 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.6169ms
+2025-10-23 22:48:36.172 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:36.172 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:36.172 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:36.174 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:36.174 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.8869ms
+2025-10-23 22:48:37.186 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:37.187 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:37.187 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:37.190 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:37.190 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 3.7884ms
+2025-10-23 22:48:38.208 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:38.208 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:38.208 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:38.212 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:38.212 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 4.4004ms
+2025-10-23 22:48:39.225 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5088/metrics.json - null null
+2025-10-23 22:48:39.225 +05:30 [INF] Executing endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:39.225 +05:30 [INF] Writing value of type '<>f__AnonymousType2`8' as Json.
+2025-10-23 22:48:39.227 +05:30 [INF] Executed endpoint 'HTTP: GET /metrics.json'
+2025-10-23 22:48:39.227 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5088/metrics.json - 200 null application/json; charset=utf-8 2.6722ms
+2025-10-23 22:48:45.696 +05:30 [INF] Batch complete: 0 uploaded, 0 skipped, updating DB...
+2025-10-23 22:48:45.697 +05:30 [INF] DB updated for 0 items. Elapsed: 123.2s
+2025-10-23 22:48:46.036 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 22:48:46.037 +05:30 [INF] No more records to migrate. Exiting.
+2025-10-23 22:48:46.039 +05:30 [INF] Migration finished. Succeeded=0, Failed=3, Skipped=0
+2025-10-23 23:57:35.928 +05:30 [INF] User profile is available. Using 'C:\Users\asabd\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 23:57:42.055 +05:30 [INF] Starting migration to s3://awss3operationscsharp/files/ with parallelism=64, batch=2000, library=
+2025-10-23 23:57:47.062 +05:30 [INF] Executed DbCommand (229ms) [Parameters=[@__p_1='?' (DbType = Int32), @__8__locals1_lastId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(@__p_1) [f].[Id], [f].[ContentType], [f].[CreatedAt], [f].[FileName], [f].[FileSize], [f].[FileStorage], [f].[LibraryCode], [f].[ModifiedAt], [f].[RelativePath]
+FROM [FileRecord] AS [f]
+WHERE [f].[FileStorage] = 0 AND [f].[Id] > @__8__locals1_lastId_0
+ORDER BY [f].[Id]
+2025-10-23 23:57:47.187 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5088'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-23 23:57:47.220 +05:30 [INF] Now listening on: http://0.0.0.0:49283
+2025-10-23 23:57:52.612 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 23:57:52.612 +05:30 [INF] Hosting environment: Development
+2025-10-23 23:57:52.612 +05:30 [INF] Content root path: D:\AWS operations\C#\AWSS3Operation\src\S3Migrator

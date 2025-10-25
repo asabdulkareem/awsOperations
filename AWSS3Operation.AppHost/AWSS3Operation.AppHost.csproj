@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.3.1" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>7fc430b8-500c-48b4-add3-eee563a61adb</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\AWSS3Operations\AWSS3Operations.csproj" />
+    <ProjectReference Include="..\src\FileUpload\FileUpload.csproj" />
+    <ProjectReference Include="..\src\S3Migrator\S3Migrator.csproj" />
+  </ItemGroup>
+
+</Project>

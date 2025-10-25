@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{20D1C4AF-62E1-475B-B22C-8A4DAFB89D26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "S3Migrator", "src\S3Migrator\S3Migrator.csproj", "{F68A7BB9-8A71-52FC-93CB-7820B27C657B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AWSS3Operation.AppHost", "AWSS3Operation.AppHost\AWSS3Operation.AppHost.csproj", "{DB2F9DAC-B0D3-43B2-9E35-ADDACE09FA79}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AWSS3Operation.ServiceDefaults", "AWSS3Operation.ServiceDefaults\AWSS3Operation.ServiceDefaults.csproj", "{A0D673C1-AA5B-A5C9-5506-2C454DFA9E20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileUpload", "src\FileUpload\FileUpload.csproj", "{18034763-1E41-A85D-E6F8-98A47BCC38B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AWSS3Operations", "src\AWSS3Operations\AWSS3Operations.csproj", "{2F21E6CA-2E6B-BC2A-2E3C-D5DFED423049}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F68A7BB9-8A71-52FC-93CB-7820B27C657B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F68A7BB9-8A71-52FC-93CB-7820B27C657B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F68A7BB9-8A71-52FC-93CB-7820B27C657B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F68A7BB9-8A71-52FC-93CB-7820B27C657B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB2F9DAC-B0D3-43B2-9E35-ADDACE09FA79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB2F9DAC-B0D3-43B2-9E35-ADDACE09FA79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB2F9DAC-B0D3-43B2-9E35-ADDACE09FA79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB2F9DAC-B0D3-43B2-9E35-ADDACE09FA79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0D673C1-AA5B-A5C9-5506-2C454DFA9E20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0D673C1-AA5B-A5C9-5506-2C454DFA9E20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0D673C1-AA5B-A5C9-5506-2C454DFA9E20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0D673C1-AA5B-A5C9-5506-2C454DFA9E20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18034763-1E41-A85D-E6F8-98A47BCC38B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18034763-1E41-A85D-E6F8-98A47BCC38B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18034763-1E41-A85D-E6F8-98A47BCC38B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18034763-1E41-A85D-E6F8-98A47BCC38B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F21E6CA-2E6B-BC2A-2E3C-D5DFED423049}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F21E6CA-2E6B-BC2A-2E3C-D5DFED423049}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F21E6CA-2E6B-BC2A-2E3C-D5DFED423049}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F21E6CA-2E6B-BC2A-2E3C-D5DFED423049}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F68A7BB9-8A71-52FC-93CB-7820B27C657B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{18034763-1E41-A85D-E6F8-98A47BCC38B6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2F21E6CA-2E6B-BC2A-2E3C-D5DFED423049} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ED2D2785-7D94-48CC-8AD2-3718696CF7DE}
+	EndGlobalSection
+EndGlobal

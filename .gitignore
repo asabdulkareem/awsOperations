@@ -1,0 +1,11 @@
+/AWSS3Operation.AppHost/bin
+/AWSS3Operation.AppHost/obj
+/AWSS3Operation.ServiceDefaults/bin
+/AWSS3Operation.ServiceDefaults/obj
+/src/AWSS3Operations/obj
+/src/AWSS3Operations/bin
+/src/FileUpload/obj
+/src/FileUpload/bin
+/src/S3Migrator/obj
+/src/S3Migrator/bin
+/.vs
